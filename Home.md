@@ -1,5 +1,3 @@
-# Deep Fake Detection
-
 Current priorities:
 
 * Build our own dataset with deepfakes.  
