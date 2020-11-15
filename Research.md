@@ -4,7 +4,8 @@
 
 ## Methods/Algorithms
 
-List algorithms and methods 
+* [Deep Learning for Deepfakes Creation and Detection: A Survey](https://arxiv.org/pdf/1909.11573.pdf): Good starting point for viewing the land scape. Contains a nice set of notable DeepFake tools.
+  * > "By reviewing the background of deepfakes and state-of-the-art deepfake detection methods, this study provides a comprehensive overview of deepfake techniques and facilitates the development of new and more robust methods to deal with the increasingly challenging deepfakes"
 
 ## Open Code
 
