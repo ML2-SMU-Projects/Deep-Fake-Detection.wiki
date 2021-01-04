@@ -4,7 +4,7 @@ Current priorities on this project:
 * Look into Gans and how they're made.
 * More existing examples of prior research.
 
-I these items to the research wiki page for sharing!
+Add these items to the research wiki page for sharing!
 
 ## Wiki Contents
 
