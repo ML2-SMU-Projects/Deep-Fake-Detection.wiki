@@ -6,9 +6,27 @@
 
 ## Methods/Algorithms
 
-* [Deep Learning for Deepfakes Creation and Detection: A Survey](https://arxiv.org/pdf/1909.11573.pdf): Good starting point for viewing the land scape. Contains a nice set of notable DeepFake tools.
+* [Deep Learning for Deepfakes Creation and Detection: A Survey](https://arxiv.org/pdf/1909.11573.pdf): Good starting point for viewing the landscape. Contains a nice set of notable deepfake tools.
   * > "By reviewing the background of deepfakes and state-of-the-art deepfake detection methods, this study provides a comprehensive overview of deepfake techniques and facilitates the development of new and more robust methods to deal with the increasingly challenging deepfakes"
   * July, 2020
+* DCGANS (Deep Convolutional GANS) 
+  * A kind of GAN with convolutions.
+  * LeakyRelu and TanH are recommended.
+* WGANS (Wasserstein GANs)
+  * These use Wasserstein Distance which allows for a smoother gradient. 
+  * When using Wasserstein GANS the discriminator is called the critic 
+* SAGANS (Self-Attention GANs)
+  * These include a “attention mechanism” which allows for global information to be used locally.
+* CGAN (Conditional GANS)
+  * Allows for the class or other attributes to be specified to the generator
+  * https://machinelearningmastery.com/how-to-develop-a-conditional-generative-adversarial-network-from-scratch/
+* cDCGAN (conditional deep convolutional GAN)
+  * These have both convolutions and the ability for class or other attributes to be specified to the generator. 
+
+
+
+
+
 
 ## Open Code
 
