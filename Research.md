@@ -19,7 +19,7 @@
   * These include a “attention mechanism” which allows for global information to be used locally.
 * CGAN (Conditional GANS)
   * Allows for the class or other attributes to be specified to the generator
-  * https://machinelearningmastery.com/how-to-develop-a-conditional-generative-adversarial-network-from-scratch/
+  * [Tutorial](https://machinelearningmastery.com/how-to-develop-a-conditional-generative-adversarial-network-from-scratch/)
 * cDCGAN (conditional deep convolutional GAN)
   * These have both convolutions and the ability for class or other attributes to be specified to the generator. 
 
