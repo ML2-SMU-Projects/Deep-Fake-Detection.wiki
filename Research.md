@@ -47,3 +47,7 @@
 * [Facebook contest reveals deepfake detection is still an ‘unsolved problem’](https://www.theverge.com/21289164/facebook-deepfake-detection-challenge-unsolved-problem-ai)
   * Accuracy rates on unseen data ~ 68%
   * Related: [from FaceBook] [Deepfake Detection Challenge Results: An open initiative to advance AI](https://ai.facebook.com/blog/deepfake-detection-challenge-results-an-open-initiative-to-advance-ai)
+
+## Papers
+
+* [Deepfake detection paper: Facebook/Deep AI](https://arxiv.org/pdf/1910.08854v1.pdf)
