@@ -7,3 +7,5 @@ The environment can be built using the following commands. **Note**: This image 
 $ docker build -t <tag_name>:<version> .
 $ docker run --<name> -it <tag_name>:<version>
 ```
+
+Once the container is running, VSCode can be attached to the container using the [remote-containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers).
