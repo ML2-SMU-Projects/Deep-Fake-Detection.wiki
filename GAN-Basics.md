@@ -3,3 +3,5 @@ The objective of the generator (G(x)) is to create synthetic data that is good e
 The objective of the discriminator (D(x)) is to distinguish between real and synthetic data.
 
 The networks are trained based on the output of each other, which drives the optimization.
+
+![basic GAN](./img/GAN.svg)
