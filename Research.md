@@ -1,5 +1,6 @@
 ## Open Datasets
 
+* [Deepfakes: Medical Image Tamper Detection Data Set](https://archive.ics.uci.edu/ml/datasets/Deepfakes%3A+Medical+Image+Tamper+Detection): Attackers have the ability to intercept and add/remove medical evidence in medical imagery with high realism using deep learning.
 * [Deepfake Detection Challenge](https://www.kaggle.com/c/deepfake-detection-challenge/overview): A kaggle challenge on detection of deepfake manipulation of video or audio. Very large dataset ~400 GB.
 * [Deepfake Detection Challenge Dataset](https://ai.facebook.com/datasets/dfdc/?fbclid=IwAR1FTQsrXt6X9AuxrA2vdDBuNgr27kQZqLALTfwtQEqUGI50l_JJsQmsSA8): Small dataset of 5K videos, Large dataset of 100,000 videos.
   * > "We partnered with other industry leaders and academic experts in September 2019 to create the Deepfake Detection Challenge (DFDC) in order to accelerate development of new ways to detect deepfake videos. In doing so, we created and shared a unique new dataset for the challenge consisting of more than 100,000 videos. The DFDC has enabled experts from around the world to come together, benchmark their deepfake detection models, try new approaches, and learn from each others’ work."
