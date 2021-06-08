@@ -8,6 +8,9 @@
 
 # Posts
 
+* Dive Into Deep Learning - Generative Adversarial Networks (PyTorch)
+    * [Generative Adversarial Networks](https://d2l.ai/chapter_generative-adversarial-networks/gan.html)
+    * [Deep Convolutional Generative Adversarial Networks](https://d2l.ai/chapter_generative-adversarial-networks/dcgan.html)
 * [Best Resources for Getting Started With GANs](https://machinelearningmastery.com/resources-for-getting-started-with-generative-adversarial-networks/)
 * [A Gentle Introduction to Generative Adversarial Networks (GANs)](https://machinelearningmastery.com/what-are-generative-adversarial-networks-gans/)
 
